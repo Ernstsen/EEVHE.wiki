@@ -1,4 +1,4 @@
-The are multiple types of integration testing possible. One is for a client to cast multiple votes with different id's, described in [Multiple votes from client](/Integration-Testing#multiple-votes-from-client), or a run-all integration test creating all participants, voting, and terminating by itself [Full Integration Test](/Integration-Testing#full-integration-test).
+The are multiple types of integration testing possible. One is for a client to cast multiple votes with different id's, described in [Multiple votes from client](/Ernstsen/EEVHE/wiki/Integration-Testing#multiple-votes-from-client), or a run-all integration test creating all participants, voting, and terminating by itself [Full Integration Test](/Ernstsen/EEVHE/wiki/Integration-Testing#full-integration-test).
 
 # Multiple votes from client
 The client can be configured to dispatch multiple randomized votes, as to test the server. This is done by running as such:

@@ -36,7 +36,13 @@ defines as: `` --time -days=#days -hours=#days -min=#minutes``, where one or mor
 The second input necessary is a list of addresses for all the Decryption Authorities on the form
 ``--addresses -id1_address1 -id3address2 ...``
 
-The third and last input are the location of the output file. This is passed as: ``--outputFolder=path/to/folder``
+The third input are the location of the output file. This is passed as: ``--outputFolder=path/to/folder``
+
+The fourth and last input, is the location of the ``.pem`` file containing the secret key, paired with the global
+certificate
+
+The folder will contain the common output as ``JSON`` in the file ``common_input.json``. The folder will also contain
+a ``.zip`` file for each ``DecryptionAuthority`` with a private key, and a certificate signed by the global certificate.
 
 ## Decryption Authority
 
@@ -50,13 +56,13 @@ The arguments are as follows:
 * ``id`` the id is mandatory and must correspond to the address in the configuration that the authority is hosted on
 * ``port`` the port to launch the server on - *default=8080*
 * ``bb/bulletinBoard`` url pointing at the ``BulletinBoard`` to be used in the election
-* ``conf`` path to the file output by the ``SystemConfigurer`` in the previous step
+* ``conf`` path to the directory containing the files output by the ``SystemConfigurer`` in the previous step
 
-Besides the arguments a file containing the possible candidates must be present at the relative
-path ``conf/testing_candidates.json`` for all the honest decryption authorities.
+In addition to the arguments, a file containing the possible candidates must be present at the relative
+path ``$confArgument/candidates.json`` for all the honest decryption authorities, and a zip file containing the private
+input output by the ``SystemConfigurer`` named ``DA$id.zip``
 
-Using ``bin/decryptionAuthority.sh`` takes ``id`` as a paremeter, and assumes output from configurer is
-in `conf/common_input.json`
+Using ``bin/decryptionAuthority.sh`` takes ``id`` as a paremeter, and assumes output from configurer is in ``conf/``
 
 ## Client
 

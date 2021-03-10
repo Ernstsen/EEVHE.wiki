@@ -22,13 +22,14 @@ argument `--port=xx ` the bulletin board will be available on port xx. Standard 
 
 Used in creating the common input for all Decryption Authorities. These looks as follows:
 
-|    Field   |                               Description                               |
-|:----------:|:-----------------------------------------------------------------------:|
-| pHex       | Keygeneration parameter ``p`` in hexadecimal encoding                   |
-| gHex       | Keygeneration parameter ``g`` in hexadecimal encoding                   |
-| eHex       | Keygeneration parameter ``e`` in hexadecimal encoding                   |
-| endTime    | Time that election terminates in ms since January 1, 1970, 00:00:00 GMT |
-| infos      | List of ``(id, address)`` tuples for ALL Decryption Authorities         |
+|           Field           |                               Description                               |
+|:-------------------------:|:-----------------------------------------------------------------------:|
+| pHex                      | Keygeneration parameter ``p`` in hexadecimal encoding                   |
+| gHex                      | Keygeneration parameter ``g`` in hexadecimal encoding                   |
+| eHex                      | Keygeneration parameter ``e`` in hexadecimal encoding                   |
+| endTime                   | Time that election terminates in ms since January 1, 1970, 00:00:00 GMT |
+| infos                     | List of ``(id, address)`` tuples for ALL Decryption Authorities         |
+|encodedElectionCertificate | .pem representation of the election certificate/global certificate      |
 
 The input to the configurer is the termination time of the election. Votes cast after this moment are not valid. It is
 defines as: `` --time -days=#days -hours=#days -min=#minutes``, where one or more of these can be specified.

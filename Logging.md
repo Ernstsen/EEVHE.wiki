@@ -1,5 +1,5 @@
 # Logging in EVHE
-*Logging is unchanged from EVHE. The wiki-page is unchanged *
+_Logging is unchanged from EVHE. The wiki-page is unchanged_
 
 For the logging tasks of EVHE Apache's Log4j2 was selected. 
 

@@ -39,8 +39,8 @@ The second input necessary is a list of addresses for all the Decryption Authori
 
 The third input are the location of the output file. This is passed as: ``--outputFolder=path/to/folder``
 
-The fourth and last input, is the location of the ``.pem`` file containing the secret key, paired with the global
-certificate
+The fourth and fifth inputs, are the locations of the ``.pem`` files containing the secret key, and the global
+certificate, respectively.
 
 The folder will contain the common output as ``JSON`` in the file ``common_input.json``. The folder will also contain
 a ``.zip`` file for each ``DecryptionAuthority`` with a private key, and a certificate signed by the global certificate.
